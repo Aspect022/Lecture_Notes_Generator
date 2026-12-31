@@ -37,8 +37,8 @@ This is a Python-based AI mini-project that converts lecture materials from vari
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/lecture-notes-generator.git
-   cd lecture-notes-generator
+   git clone https://github.com/Aspect022/Lecture_Notes_Generator.git
+   cd Lecture_Notes_Generator
 
 
 2. Install dependencies:
